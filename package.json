@@ -1,0 +1,13 @@
+{
+  "name": "export-browser-cookies",
+  "version": "0.1.0",
+  "description": "Export cookies from Chrome DevTools via CDP and output JSON",
+  "main": "export-cookies.js",
+  "type": "commonjs",
+  "bin": {
+    "export-cookies": "./export-cookies.js"
+  },
+  "dependencies": {
+    "chrome-remote-interface": "^0.31.0"
+  }
+}
